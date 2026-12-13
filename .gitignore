@@ -1,0 +1,9 @@
+# Local scrape of the old Squarespace site (reference only)
+_scrape/
+# Windows / Google Drive clutter
+desktop.ini
+Thumbs.db
+__pycache__/
+# Cloudflare local dev
+.wrangler/
+.dev.vars
