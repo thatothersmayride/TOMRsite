@@ -138,5 +138,11 @@ We are working toward the capability to provide: **Pre and post-trip lodging · 
 6. Only then cancel the Squarespace **website** plan, not the domain. The plan renews May 25, 2027.
 7. Transfer the domain registration from Squarespace to Cloudflare Registrar (about $10–11/yr) **before the early-March renewal**. DNS must already be on Cloudflare. Unlock the domain in Squarespace, copy the transfer code, start the transfer in Cloudflare (Domain Registration → Transfer), and approve the confirmation email. The site stays up throughout. It costs money, so confirm with me before starting.
 
+## Status (Dec 13, 2026)
+- Steps 1–5 done. Pages project `tomrsite` deploys from this repo's `main` branch (output folder `site`), with thatothersmayride.com and www as custom domains. DNS is on Cloudflare. Sitemap resubmitted in Search Console (property https://www.thatothersmayride.com/).
+- Step 6 done: the Squarespace website plan cancels May 25, 2027 (no refund).
+- Step 7 submitted: the domain transfer to Cloudflare Registrar is paid and in progress. Check Cloudflare → Domains → Registrations to confirm it finished.
+- Newsletter signup (functions/api/subscribe.js) isn't active: it needs RESEND_API_KEY + NOTIFY_EMAIL set in Pages. Low priority.
+
 ## How I want to work
 Explain each step in plain language. Ask before anything that costs money, changes DNS, or cancels anything.
