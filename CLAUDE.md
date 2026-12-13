@@ -5,7 +5,7 @@ Rebuild **thatothersmayride.com** (That Others May Ride, TOMR) as a static site 
 
 ## Decisions already made
 - **Host: Cloudflare Pages, free plan.** It has unlimited bandwidth, and the site is mostly photos. You can deploy by drag-and-drop ("Upload assets") or from a GitHub repo.
-- **Domain:** thatothersmayride.com stays registered at Squarespace Domains ($15/yr, renews in early March). Point DNS at Cloudflare Pages. Don't transfer the domain yet.
+- **Domain:** thatothersmayride.com stays registered at Squarespace Domains ($15/yr, renews in early March). Point DNS at Cloudflare Pages. **Decided 2026-12-13:** after cutover, transfer the domain registration to Cloudflare Registrar (step 7), before the March renewal.
 - **Plain HTML/CSS with minimal JS.** No framework or build step unless there's a real need. I'm not a web developer, so it should be easy for me to edit text later.
 - **Keep every existing URL**, because I run a **Google Ads campaign** that points at these pages and they're indexed by Google: `/`, `/about`, `/photos`, `/testimonials`, `/sponsors`, `/contact`, `/donate`. Use `about.html` etc. with clean URLs, or folders with `index.html`. Either way, `/about` must resolve with no redirect chain. `/cart` can 404 or redirect to `/`.
 - **Keep the SEO page titles** (listed below) and write a meta description for each page. Add Open Graph tags, a sitemap.xml, robots.txt, and a nonprofit JSON-LD block (name, EIN, URL, Grand Junction, CO).
@@ -136,6 +136,7 @@ We are working toward the capability to provide: **Pre and post-trip lodging · 
 4. Add the custom domain in Cloudflare Pages (both `thatothersmayride.com` and `www`). Walk me through the DNS records to change in Squarespace Domains, step by step. Don't disturb any existing MX/email records.
 5. Confirm HTTPS works on both hostnames and that every old URL loads. Then check Google Ads final URLs and resubmit the sitemap in Google Search Console (the site is already verified there).
 6. Only then cancel the Squarespace **website** plan, not the domain. The plan renews May 25, 2027.
+7. Transfer the domain registration from Squarespace to Cloudflare Registrar (about $10–11/yr) **before the early-March renewal**. DNS must already be on Cloudflare. Unlock the domain in Squarespace, copy the transfer code, start the transfer in Cloudflare (Domain Registration → Transfer), and approve the confirmation email. The site stays up throughout. It costs money, so confirm with me before starting.
 
 ## How I want to work
 Explain each step in plain language. Ask before anything that costs money, changes DNS, or cancels anything.
