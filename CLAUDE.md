@@ -138,11 +138,12 @@ We are working toward the capability to provide: **Pre and post-trip lodging · 
 6. Only then cancel the Squarespace **website** plan, not the domain. The plan renews May 25, 2027.
 7. Transfer the domain registration from Squarespace to Cloudflare Registrar (about $10–11/yr) **before the early-March renewal**. DNS must already be on Cloudflare. Unlock the domain in Squarespace, copy the transfer code, start the transfer in Cloudflare (Domain Registration → Transfer), and approve the confirmation email. The site stays up throughout. It costs money, so confirm with me before starting.
 
-## Status (Dec 13, 2026)
+## Status (Dec 20, 2026)
 - Steps 1–5 done. Pages project `tomrsite` deploys from this repo's `main` branch (output folder `site`), with thatothersmayride.com and www as custom domains. DNS is on Cloudflare. Sitemap resubmitted in Search Console (property https://www.thatothersmayride.com/).
-- Step 6 done: the Squarespace website plan cancels May 25, 2027 (no refund).
-- Step 7 submitted: the domain transfer to Cloudflare Registrar is paid and in progress. Check Cloudflare → Domains → Registrations to confirm it finished.
+- Step 6 done: the Squarespace website plan cancels May 25, 2027. Last invoice #236027313 (May 25, 2026, $278). A refund request for the unused ~163 days (~$124) was sent to Squarespace support Dec 17; waiting on a reply to the TOMR Gmail.
+- Step 7 done: the domain transfer to Cloudflare Registrar finished Dec 19, 2026. The registry lists Cloudflare as the registrar, expiring Mar 22, 2028. Squarespace no longer holds anything except the website plan until it lapses.
 - Newsletter signup (functions/api/subscribe.js) isn't active: it needs RESEND_API_KEY + NOTIFY_EMAIL set in Pages. Low priority.
+- Google Ads (account 635-797-8035): the campaign "Brand - That Others May Ride" (built Nov 27) has served only 1 impression ($1.94) on target-CPA bidding with 0 conversions. Suggested switching to Maximize clicks with a ~$2.50 max CPC; not changed, waiting on Tim. The conversion action "Donate page visit" is awaiting conversions; "Purchase" is misconfigured but unused. One draft is in progress.
 
 ## How I want to work
 Explain each step in plain language. Ask before anything that costs money, changes DNS, or cancels anything.
